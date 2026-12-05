@@ -7,8 +7,8 @@ DOMAIN,www.googleapis.com
 
 # GitHub
 DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubusercontent.com
 
 # YouTube
 DOMAIN,init-stream.maasea.workers.dev

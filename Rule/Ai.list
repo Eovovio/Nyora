@@ -1,4 +1,6 @@
 # OpenAI / ChatGPT
+AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
+AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,chatgpt.livekit.cloud
 DOMAIN,host.livekit.cloud
@@ -18,8 +20,6 @@ DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
-AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
-AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
 
 # Anthropic / Claude
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -31,10 +31,9 @@ DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
-IP-CIDR,160.79.104.0/21,no-resolve
-IP-CIDR6,2607:6bc0::/32,no-resolve
 
 # Google Gemini / AI Studio / NotebookLM / Antigravity
+AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
@@ -84,7 +83,6 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
-AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
 
 # Copilot
 DOMAIN,copilot-proxy.githubusercontent.com
@@ -122,6 +120,8 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,x.ai
 
 # 兜底
-IP-CIDR,199.47.142.0/23,no-resolve
 IP-ASN,399358,no-resolve
 IP-ASN,401518,no-resolve
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve

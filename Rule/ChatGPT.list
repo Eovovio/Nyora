@@ -1,5 +1,8 @@
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN-KEYWORD,chatgpt
+DOMAIN-KEYWORD,codex
+DOMAIN-KEYWORD,openai
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,api.statsig.com
@@ -23,11 +26,8 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,turn.livekit.cloud
-DOMAIN-KEYWORD,chatgpt
-DOMAIN-KEYWORD,codex
-DOMAIN-KEYWORD,openai
+IP-ASN,401518,no-resolve
 IP-CIDR,199.47.142.0/23,no-resolve
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
-IP-ASN,401518,no-resolve
