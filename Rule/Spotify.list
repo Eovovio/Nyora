@@ -5,4 +5,3 @@ DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-KEYWORD,spotify
 USER-AGENT,Spotify*
 IP-CIDR,35.186.224.47/32,no-resolve
-PROCESS-NAME,com.spotify.music
