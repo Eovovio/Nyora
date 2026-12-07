@@ -1,4 +1,3 @@
-# OpenAI / ChatGPT
 AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
 AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
 DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -21,7 +20,6 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
 
-# Anthropic / Claude
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,anthropic.com
@@ -32,7 +30,6 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
-# Google Gemini / AI Studio / NotebookLM / Antigravity
 AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
@@ -84,7 +81,6 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 
-# Copilot
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,licensing.m365.svc.cloud.microsoft
 DOMAIN,login.microsoftonline.com
@@ -97,11 +93,9 @@ DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,githubcopilot.com
 
-# Cursor
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 
-# Perplexity / Grok / Meta
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.meta.com
 DOMAIN,aidemos.meta.com

@@ -1,8 +1,3 @@
-# Sukka's Ruleset - Reject URL
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# Need Surge Module: https://ruleset.skk.moe/Modules/sukka_mitm_hostnames.sgmodule
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 URL-REGEX,^https?://premiumyva\.appspot\.com/vmclickstoadvertisersite
 URL-REGEX,^https?://service\.4gtv\.tv/4gtv/Data/(GetAD|ADLog)
