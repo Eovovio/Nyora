@@ -1,15 +1,7 @@
-#########################################
 # Sukka's Ruleset - LAN
-# Last Updated: 2026-11-30T09:44:05.973Z
-# Size: 50
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# This file includes rules for LAN DOMAIN and reserved TLDs.
-#
-# $content-hash-v1$:nVpX_h0nIyzL5MsuCF2i1KBR5cvjteT_PmImAu9CVzk$
-#########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,home
@@ -60,4 +52,3 @@ DOMAIN-SUFFIX,254.169.in-addr.arpa
 DOMAIN-SUFFIX,huaweimobilewifi.com
 DOMAIN,instant.arubanetworks.com
 DOMAIN,setmeup.arubanetworks.com
-################## EOF ##################

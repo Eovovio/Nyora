@@ -1,15 +1,7 @@
-#########################################
 # Sukka's Ruleset - General Global Services
-# Last Updated: 2026-12-02T05:29:18.338Z
-# Size: 1279
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# This file contains rules for services that are NOT available inside the Mainland China.
-#
-# $content-hash-v1$:Gq5jCYegEGMGiTthjhp46EDHW52wcVagt1epDOImJf0$
-#########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,ac
 DOMAIN-SUFFIX,ai
@@ -1289,4 +1281,3 @@ DOMAIN-KEYWORD,browserleaks
 DOMAIN-KEYWORD,dropbox
 DOMAIN-KEYWORD,pinterest
 USER-AGENT,Roam*
-################## EOF ##################

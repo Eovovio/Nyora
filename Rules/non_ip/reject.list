@@ -1,15 +1,8 @@
-#########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-12-04T10:54:50.473Z
-# Size: 371
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining
-#
 # The file contains wildcard domains from data source mentioned in /domainset/reject file
-#
 # This file contains data from:
 #   - https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 #   - https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt
@@ -33,9 +26,6 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
-#
-# $content-hash-v1$:u03yVr4ktHCMOR4podtoXQ0HYOJVOeJZGm80BILrtK0$
-#########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
 DOMAIN-SUFFIX,api.bz
@@ -407,4 +397,3 @@ IP-CIDR6,2402:db40:5100:1011::5/128,no-resolve
 IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve
 IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
-################## EOF ##################

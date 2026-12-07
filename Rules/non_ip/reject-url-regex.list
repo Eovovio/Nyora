@@ -1,16 +1,8 @@
-#########################################
 # Sukka's Ruleset - Reject URL
-# Last Updated: 2026-11-30T09:44:05.926Z
-# Size: 177
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# The ruleset supports AD blocking, tracking protection, privacy protection, anti-phishing, anti-mining
 # Need Surge Module: https://ruleset.skk.moe/Modules/sukka_mitm_hostnames.sgmodule
-#
-# $content-hash-v1$:UiQIoyNXDx8RDVCNgvBJDjnh9S9CWYHnCiLeMKtH_dU$
-#########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 URL-REGEX,^https?://premiumyva\.appspot\.com/vmclickstoadvertisersite
 URL-REGEX,^https?://service\.4gtv\.tv/4gtv/Data/(GetAD|ADLog)
@@ -188,4 +180,3 @@ URL-REGEX,^https?://api\.zhuishushenqi\.com/(notification/shelfMessage|recommend
 URL-REGEX,^https?://dspsdk\.abreader\.com/v\d/api/ad\?
 URL-REGEX,^https?://mi\.gdt\.qq\.com/gdt_mview\.fcg
 URL-REGEX,^http://\d\d?\d?\.\d\d?\d?\.\d\d?\d?\.\d\d?\d?/(EcomResourceServer/AdPlayPage/adinfo|MobileAdServer/)
-################## EOF ##################
