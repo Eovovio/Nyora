@@ -1,32 +1,3 @@
-# Sukka's Ruleset - Anti Bogus Domain
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# This file contains data from:
-#   - https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
-#   - https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt
-#   - https://cdn.jsdelivr.net/gh/hoshsadiq/adblock-nocoin-list@master/nocoin.txt
-#   - https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/14_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/250_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/7_optimized.txt
-#   - https://github.com/curbengh/botnet-filter
-#   - https://github.com/felixonmars/dnsmasq-china-list
-#   - https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
-#   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
-#   - https://ublockorigin.pages.dev/filters/annoyances.min.txt
-#   - https://ublockorigin.pages.dev/filters/badware.min.txt
-#   - https://ublockorigin.pages.dev/filters/filters.min.txt
-#   - https://ublockorigin.pages.dev/filters/privacy.min.txt
-#   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
-#   - https://ublockorigin.pages.dev/thirdparties/easylist-annoyances.txt
-#   - https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt
-#   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
-#   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,39.107.15.115/32,no-resolve
