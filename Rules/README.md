@@ -1,6 +1,6 @@
 # Sukka Ruleset for Surge
 
-This directory mirrors the `List/` directory of [SukkaLab/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe/tree/d3b7e535466eea1ecd241168f9b7ab5f41698deb/List) at commit `d3b7e535466eea1ecd241168f9b7ab5f41698deb`. The rule files are byte-for-byte unchanged; only the extension was renamed from `.conf` to `.list`.
+This directory mirrors the `List/` directory of [SukkaLab/ruleset.skk.moe](https://github.com/SukkaLab/ruleset.skk.moe/tree/d3b7e535466eea1ecd241168f9b7ab5f41698deb/List) at commit `d3b7e535466eea1ecd241168f9b7ab5f41698deb`. The rule files use the `.list` extension instead of `.conf`. On 2026-12-07, ordinary comments were removed without changing or reordering any active rule lines. Original licensing and attribution notices remain in the files.
 
 - `domainset/`: 10 Surge `DOMAIN-SET` files.
 - `non_ip/`: 39 Surge non-IP `RULE-SET` files.
