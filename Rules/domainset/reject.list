@@ -1,16 +1,3 @@
-# Sukka's Ruleset - Reject Base
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# This file contains data from:
-#   - https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt
-#   - https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt
-#   - https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
-#   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
-#   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 1oavsblobprodcus350.blob.core.windows.net
 2016.sina.cn
 37bvsblobprodcus311.blob.core.windows.net

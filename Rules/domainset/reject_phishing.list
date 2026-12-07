@@ -1,11 +1,3 @@
-# Sukka's Ruleset - Reject Phishing
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# This file contains data from:
-#   - https://curbengh.github.io/phishing-filter/phishing-filter-domains.txt
-#   - https://phishing.army/download/phishing_army_blocklist.txt
-#   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .0-1-x.16215785.xyz
 .0-1-x.26215785.xyz
