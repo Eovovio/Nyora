@@ -1,8 +1,3 @@
-# Sukka's Ruleset - Streaming (Non-IP and IP)
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# Modified 2026-12-07: merged non_ip/stream.list and ip/stream.list; exact duplicates removed.
 
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net

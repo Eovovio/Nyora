@@ -1,12 +1,4 @@
-# AI rules for Surge (Nyora non-IP rules and Sukka IP rules)
-# License: AGPL 3.0
-# Homepage: https://ruleset.skk.moe
-# GitHub: https://github.com/SukkaW/Surge
-# This file contains data from:
-#   - https://openai.com/chatgpt-voice.json (last updated: 2026-12-05T21:31:16.426Z)
-# Modified 2026-12-07: combined non_ip/ai.list and ip/ai.list; exact duplicate rules removed.
 
-# OpenAI / ChatGPT
 AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
 AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
 DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -29,7 +21,6 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
 
-# Anthropic / Claude
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,anthropic.com
@@ -40,7 +31,6 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
-# Google Gemini / AI Studio / NotebookLM / Antigravity
 AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
@@ -92,7 +82,6 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 
-# Copilot
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,licensing.m365.svc.cloud.microsoft
 DOMAIN,login.microsoftonline.com
@@ -105,11 +94,9 @@ DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,githubcopilot.com
 
-# Cursor
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
 
-# Perplexity / Grok / Meta
 DOMAIN,ai.developer.meta.com
 DOMAIN,ai.meta.com
 DOMAIN,aidemos.meta.com
@@ -127,10 +114,8 @@ DOMAIN-SUFFIX,perplexity.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,x.ai
 
-# Sukka IP ruleset attribution marker
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 
-# Sukka AI IP rules
 IP-CIDR,4.150.28.152/32,no-resolve
 IP-CIDR,4.150.48.254/32,no-resolve
 IP-CIDR,4.151.50.34/32,no-resolve
