@@ -1,0 +1,1395 @@
+# AI rules for Surge (Nyora non-IP rules and Sukka IP rules)
+# License: AGPL 3.0
+# Homepage: https://ruleset.skk.moe
+# GitHub: https://github.com/SukkaW/Surge
+# This file contains data from:
+#   - https://openai.com/chatgpt-voice.json (last updated: 2026-12-05T21:31:16.426Z)
+# Modified 2026-12-07: combined non_ip/ai.list and ip/ai.list; exact duplicate rules removed.
+
+# OpenAI / ChatGPT
+AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com))
+AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net))
+DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,chatgpt.livekit.cloud
+DOMAIN,host.livekit.cloud
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,openai.com.cdn.cloudflare.net
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN,openaiassets.blob.core.windows.net
+DOMAIN,openaicom.imgix.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,turn.livekit.cloud
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openai.org
+
+# Anthropic / Claude
+DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudeusercontent.com
+
+# Google Gemini / AI Studio / NotebookLM / Antigravity
+AND,((DOMAIN-KEYWORD,antigravity-auto-updater-),(DOMAIN-SUFFIX,run.app))
+DOMAIN,ai.google.dev
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,aistudio.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativeai.google
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,makersuite.google.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,stitch.withgoogle.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
+
+# Copilot
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,licensing.m365.svc.cloud.microsoft
+DOMAIN,login.microsoftonline.com
+DOMAIN,m365.cloud.microsoft
+DOMAIN,substrate.office.com
+DOMAIN,sydney.bing.com
+DOMAIN,titles.prod.mos.microsoft.com
+DOMAIN-SUFFIX,copilot.cloud.microsoft
+DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# Cursor
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+
+# Perplexity / Grok / Meta
+DOMAIN,ai.developer.meta.com
+DOMAIN,ai.meta.com
+DOMAIN,aidemos.meta.com
+DOMAIN,api.llama.com
+DOMAIN,grok.x.com
+DOMAIN,imagine.meta.com
+DOMAIN,llama.developer.meta.com
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN-SUFFIX,x.ai
+
+# Sukka IP ruleset attribution marker
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+
+# Sukka AI IP rules
+IP-CIDR,4.150.28.152/32,no-resolve
+IP-CIDR,4.150.48.254/32,no-resolve
+IP-CIDR,4.151.50.34/32,no-resolve
+IP-CIDR,4.151.125.58/32,no-resolve
+IP-CIDR,4.151.146.120/32,no-resolve
+IP-CIDR,4.151.150.176/32,no-resolve
+IP-CIDR,4.151.162.218/32,no-resolve
+IP-CIDR,4.151.178.112/32,no-resolve
+IP-CIDR,4.151.200.38/32,no-resolve
+IP-CIDR,4.151.204.68/32,no-resolve
+IP-CIDR,4.154.76.98/32,no-resolve
+IP-CIDR,4.155.146.196/32,no-resolve
+IP-CIDR,4.155.233.173/32,no-resolve
+IP-CIDR,4.190.156.139/32,no-resolve
+IP-CIDR,4.190.204.74/32,no-resolve
+IP-CIDR,4.193.188.169/32,no-resolve
+IP-CIDR,4.197.155.147/32,no-resolve
+IP-CIDR,4.197.172.116/32,no-resolve
+IP-CIDR,4.197.185.255/32,no-resolve
+IP-CIDR,4.198.120.198/32,no-resolve
+IP-CIDR,4.201.73.50/32,no-resolve
+IP-CIDR,4.201.104.14/32,no-resolve
+IP-CIDR,4.201.155.22/32,no-resolve
+IP-CIDR,4.201.169.177/32,no-resolve
+IP-CIDR,4.201.186.94/32,no-resolve
+IP-CIDR,4.201.217.80/32,no-resolve
+IP-CIDR,4.213.138.217/32,no-resolve
+IP-CIDR,4.217.222.97/32,no-resolve
+IP-CIDR,4.217.235.100/32,no-resolve
+IP-CIDR,4.218.14.95/32,no-resolve
+IP-CIDR,4.223.117.119/32,no-resolve
+IP-CIDR,4.225.200.166/32,no-resolve
+IP-CIDR,4.225.221.123/32,no-resolve
+IP-CIDR,4.232.88.121/32,no-resolve
+IP-CIDR,4.242.133.59/32,no-resolve
+IP-CIDR,4.245.198.13/32,no-resolve
+IP-CIDR,4.246.114.35/32,no-resolve
+IP-CIDR,4.255.183.181/32,no-resolve
+IP-CIDR,4.255.228.31/32,no-resolve
+IP-CIDR,9.160.35.238/32,no-resolve
+IP-CIDR,9.160.36.206/32,no-resolve
+IP-CIDR,9.160.37.69/32,no-resolve
+IP-CIDR,9.160.37.102/32,no-resolve
+IP-CIDR,9.160.37.127/32,no-resolve
+IP-CIDR,9.160.37.213/32,no-resolve
+IP-CIDR,9.160.160.178/32,no-resolve
+IP-CIDR,9.160.160.218/32,no-resolve
+IP-CIDR,9.160.161.150/32,no-resolve
+IP-CIDR,9.160.162.11/32,no-resolve
+IP-CIDR,9.160.163.154/32,no-resolve
+IP-CIDR,9.160.164.236/32,no-resolve
+IP-CIDR,9.160.165.37/32,no-resolve
+IP-CIDR,9.160.165.137/32,no-resolve
+IP-CIDR,9.205.24.29/32,no-resolve
+IP-CIDR,9.205.91.41/32,no-resolve
+IP-CIDR,9.205.94.183/32,no-resolve
+IP-CIDR,9.205.94.184/31,no-resolve
+IP-CIDR,9.205.154.223/32,no-resolve
+IP-CIDR,9.205.159.112/32,no-resolve
+IP-CIDR,9.205.159.128/32,no-resolve
+IP-CIDR,9.205.159.144/32,no-resolve
+IP-CIDR,9.205.248.20/31,no-resolve
+IP-CIDR,9.205.248.42/32,no-resolve
+IP-CIDR,9.205.248.77/32,no-resolve
+IP-CIDR,9.205.248.226/32,no-resolve
+IP-CIDR,9.205.250.31/32,no-resolve
+IP-CIDR,9.205.250.126/32,no-resolve
+IP-CIDR,9.205.250.159/32,no-resolve
+IP-CIDR,13.70.126.83/32,no-resolve
+IP-CIDR,13.71.25.29/32,no-resolve
+IP-CIDR,13.71.93.12/32,no-resolve
+IP-CIDR,13.75.193.255/32,no-resolve
+IP-CIDR,13.78.35.240/32,no-resolve
+IP-CIDR,13.78.198.12/32,no-resolve
+IP-CIDR,13.87.67.156/32,no-resolve
+IP-CIDR,20.3.97.14/32,no-resolve
+IP-CIDR,20.9.6.44/32,no-resolve
+IP-CIDR,20.9.39.246/32,no-resolve
+IP-CIDR,20.9.65.240/32,no-resolve
+IP-CIDR,20.12.176.106/32,no-resolve
+IP-CIDR,20.12.192.217/32,no-resolve
+IP-CIDR,20.12.214.56/32,no-resolve
+IP-CIDR,20.12.234.67/32,no-resolve
+IP-CIDR,20.25.136.71/32,no-resolve
+IP-CIDR,20.25.176.169/32,no-resolve
+IP-CIDR,20.25.232.108/32,no-resolve
+IP-CIDR,20.29.73.138/32,no-resolve
+IP-CIDR,20.29.78.164/32,no-resolve
+IP-CIDR,20.29.94.5/32,no-resolve
+IP-CIDR,20.29.106.142/32,no-resolve
+IP-CIDR,20.29.109.127/32,no-resolve
+IP-CIDR,20.37.47.202/32,no-resolve
+IP-CIDR,20.37.248.26/32,no-resolve
+IP-CIDR,20.38.171.133/32,no-resolve
+IP-CIDR,20.41.97.13/32,no-resolve
+IP-CIDR,20.41.220.129/32,no-resolve
+IP-CIDR,20.42.209.232/32,no-resolve
+IP-CIDR,20.42.216.2/32,no-resolve
+IP-CIDR,20.45.59.121/32,no-resolve
+IP-CIDR,20.46.180.229/32,no-resolve
+IP-CIDR,20.48.96.69/32,no-resolve
+IP-CIDR,20.53.245.54/32,no-resolve
+IP-CIDR,20.55.129.73/32,no-resolve
+IP-CIDR,20.58.186.41/32,no-resolve
+IP-CIDR,20.59.119.195/32,no-resolve
+IP-CIDR,20.61.69.127/32,no-resolve
+IP-CIDR,20.63.211.30/32,no-resolve
+IP-CIDR,20.66.44.126/32,no-resolve
+IP-CIDR,20.69.27.102/32,no-resolve
+IP-CIDR,20.69.180.146/32,no-resolve
+IP-CIDR,20.70.32.20/32,no-resolve
+IP-CIDR,20.70.109.186/32,no-resolve
+IP-CIDR,20.70.112.76/32,no-resolve
+IP-CIDR,20.74.221.21/32,no-resolve
+IP-CIDR,20.78.149.97/32,no-resolve
+IP-CIDR,20.78.168.55/32,no-resolve
+IP-CIDR,20.80.28.195/32,no-resolve
+IP-CIDR,20.80.39.1/32,no-resolve
+IP-CIDR,20.83.246.205/32,no-resolve
+IP-CIDR,20.85.214.85/32,no-resolve
+IP-CIDR,20.85.245.104/32,no-resolve
+IP-CIDR,20.86.156.204/32,no-resolve
+IP-CIDR,20.89.40.149/32,no-resolve
+IP-CIDR,20.89.54.131/32,no-resolve
+IP-CIDR,20.89.98.73/32,no-resolve
+IP-CIDR,20.89.101.223/32,no-resolve
+IP-CIDR,20.89.130.145/32,no-resolve
+IP-CIDR,20.89.216.20/32,no-resolve
+IP-CIDR,20.89.236.125/32,no-resolve
+IP-CIDR,20.92.18.45/32,no-resolve
+IP-CIDR,20.92.121.243/32,no-resolve
+IP-CIDR,20.92.245.118/32,no-resolve
+IP-CIDR,20.97.3.92/32,no-resolve
+IP-CIDR,20.97.4.136/32,no-resolve
+IP-CIDR,20.97.10.7/32,no-resolve
+IP-CIDR,20.97.18.7/32,no-resolve
+IP-CIDR,20.97.113.13/32,no-resolve
+IP-CIDR,20.98.53.205/32,no-resolve
+IP-CIDR,20.98.94.72/32,no-resolve
+IP-CIDR,20.100.176.238/32,no-resolve
+IP-CIDR,20.101.89.121/32,no-resolve
+IP-CIDR,20.102.200.13/32,no-resolve
+IP-CIDR,20.106.75.64/32,no-resolve
+IP-CIDR,20.107.200.148/32,no-resolve
+IP-CIDR,20.110.74.146/32,no-resolve
+IP-CIDR,20.110.168.101/32,no-resolve
+IP-CIDR,20.113.195.227/32,no-resolve
+IP-CIDR,20.113.196.40/32,no-resolve
+IP-CIDR,20.113.199.182/32,no-resolve
+IP-CIDR,20.113.204.227/32,no-resolve
+IP-CIDR,20.113.205.18/32,no-resolve
+IP-CIDR,20.113.207.178/32,no-resolve
+IP-CIDR,20.113.209.102/32,no-resolve
+IP-CIDR,20.113.210.48/32,no-resolve
+IP-CIDR,20.114.70.148/32,no-resolve
+IP-CIDR,20.114.238.60/32,no-resolve
+IP-CIDR,20.118.36.228/32,no-resolve
+IP-CIDR,20.118.174.239/32,no-resolve
+IP-CIDR,20.120.83.0/32,no-resolve
+IP-CIDR,20.124.184.226/32,no-resolve
+IP-CIDR,20.124.193.23/32,no-resolve
+IP-CIDR,20.125.96.144/32,no-resolve
+IP-CIDR,20.125.113.188/32,no-resolve
+IP-CIDR,20.125.120.177/32,no-resolve
+IP-CIDR,20.125.122.51/32,no-resolve
+IP-CIDR,20.125.138.65/32,no-resolve
+IP-CIDR,20.127.120.244/32,no-resolve
+IP-CIDR,20.150.145.63/32,no-resolve
+IP-CIDR,20.162.96.163/32,no-resolve
+IP-CIDR,20.165.41.24/32,no-resolve
+IP-CIDR,20.165.49.209/32,no-resolve
+IP-CIDR,20.165.148.234/32,no-resolve
+IP-CIDR,20.165.155.240/32,no-resolve
+IP-CIDR,20.165.158.214/32,no-resolve
+IP-CIDR,20.165.191.7/32,no-resolve
+IP-CIDR,20.168.16.20/32,no-resolve
+IP-CIDR,20.168.16.99/32,no-resolve
+IP-CIDR,20.168.32.85/32,no-resolve
+IP-CIDR,20.168.48.117/32,no-resolve
+IP-CIDR,20.168.65.250/32,no-resolve
+IP-CIDR,20.168.72.85/32,no-resolve
+IP-CIDR,20.169.19.28/32,no-resolve
+IP-CIDR,20.169.22.39/32,no-resolve
+IP-CIDR,20.169.33.151/32,no-resolve
+IP-CIDR,20.169.33.200/32,no-resolve
+IP-CIDR,20.171.68.30/32,no-resolve
+IP-CIDR,20.171.73.212/32,no-resolve
+IP-CIDR,20.171.97.109/32,no-resolve
+IP-CIDR,20.171.138.58/32,no-resolve
+IP-CIDR,20.171.252.186/32,no-resolve
+IP-CIDR,20.175.112.94/32,no-resolve
+IP-CIDR,20.184.36.134/32,no-resolve
+IP-CIDR,20.190.104.59/32,no-resolve
+IP-CIDR,20.193.73.108/32,no-resolve
+IP-CIDR,20.194.51.26/32,no-resolve
+IP-CIDR,20.194.216.119/32,no-resolve
+IP-CIDR,20.194.216.186/32,no-resolve
+IP-CIDR,20.195.180.205/32,no-resolve
+IP-CIDR,20.195.185.53/32,no-resolve
+IP-CIDR,20.195.188.32/32,no-resolve
+IP-CIDR,20.195.188.94/32,no-resolve
+IP-CIDR,20.196.195.248/32,no-resolve
+IP-CIDR,20.197.26.229/32,no-resolve
+IP-CIDR,20.197.27.170/32,no-resolve
+IP-CIDR,20.197.177.17/32,no-resolve
+IP-CIDR,20.197.179.218/32,no-resolve
+IP-CIDR,20.197.180.156/32,no-resolve
+IP-CIDR,20.197.192.104/32,no-resolve
+IP-CIDR,20.197.198.64/32,no-resolve
+IP-CIDR,20.198.73.88/32,no-resolve
+IP-CIDR,20.198.73.189/32,no-resolve
+IP-CIDR,20.199.179.171/32,no-resolve
+IP-CIDR,20.199.240.35/32,no-resolve
+IP-CIDR,20.199.248.42/32,no-resolve
+IP-CIDR,20.200.182.97/32,no-resolve
+IP-CIDR,20.203.136.26/32,no-resolve
+IP-CIDR,20.203.144.245/32,no-resolve
+IP-CIDR,20.203.145.145/32,no-resolve
+IP-CIDR,20.203.145.225/32,no-resolve
+IP-CIDR,20.203.241.30/32,no-resolve
+IP-CIDR,20.205.234.64/32,no-resolve
+IP-CIDR,20.206.69.234/32,no-resolve
+IP-CIDR,20.206.90.17/32,no-resolve
+IP-CIDR,20.207.196.19/32,no-resolve
+IP-CIDR,20.207.197.123/32,no-resolve
+IP-CIDR,20.207.202.126/32,no-resolve
+IP-CIDR,20.208.36.62/32,no-resolve
+IP-CIDR,20.208.217.90/32,no-resolve
+IP-CIDR,20.208.229.129/32,no-resolve
+IP-CIDR,20.210.162.43/32,no-resolve
+IP-CIDR,20.210.247.237/32,no-resolve
+IP-CIDR,20.211.28.213/32,no-resolve
+IP-CIDR,20.211.100.168/32,no-resolve
+IP-CIDR,20.211.124.176/32,no-resolve
+IP-CIDR,20.211.160.187/32,no-resolve
+IP-CIDR,20.211.204.106/32,no-resolve
+IP-CIDR,20.211.207.196/32,no-resolve
+IP-CIDR,20.211.232.159/32,no-resolve
+IP-CIDR,20.212.25.108/32,no-resolve
+IP-CIDR,20.212.83.76/32,no-resolve
+IP-CIDR,20.212.202.65/32,no-resolve
+IP-CIDR,20.213.73.163/32,no-resolve
+IP-CIDR,20.213.235.219/32,no-resolve
+IP-CIDR,20.214.150.207/32,no-resolve
+IP-CIDR,20.214.186.125/32,no-resolve
+IP-CIDR,20.214.204.77/32,no-resolve
+IP-CIDR,20.214.225.136/32,no-resolve
+IP-CIDR,20.215.51.56/32,no-resolve
+IP-CIDR,20.215.69.18/32,no-resolve
+IP-CIDR,20.215.189.48/32,no-resolve
+IP-CIDR,20.215.211.9/32,no-resolve
+IP-CIDR,20.215.219.87/32,no-resolve
+IP-CIDR,20.215.248.137/32,no-resolve
+IP-CIDR,20.215.249.129/32,no-resolve
+IP-CIDR,20.215.250.197/32,no-resolve
+IP-CIDR,20.215.253.155/32,no-resolve
+IP-CIDR,20.215.254.178/32,no-resolve
+IP-CIDR,20.218.28.103/32,no-resolve
+IP-CIDR,20.218.36.119/32,no-resolve
+IP-CIDR,20.218.37.123/32,no-resolve
+IP-CIDR,20.218.43.103/32,no-resolve
+IP-CIDR,20.219.1.167/32,no-resolve
+IP-CIDR,20.219.10.94/32,no-resolve
+IP-CIDR,20.219.11.5/32,no-resolve
+IP-CIDR,20.219.56.35/32,no-resolve
+IP-CIDR,20.219.100.169/32,no-resolve
+IP-CIDR,20.219.102.5/32,no-resolve
+IP-CIDR,20.219.109.3/32,no-resolve
+IP-CIDR,20.219.115.125/32,no-resolve
+IP-CIDR,20.219.120.240/32,no-resolve
+IP-CIDR,20.219.124.186/32,no-resolve
+IP-CIDR,20.220.212.87/32,no-resolve
+IP-CIDR,20.225.60.114/32,no-resolve
+IP-CIDR,20.225.60.147/32,no-resolve
+IP-CIDR,20.225.138.3/32,no-resolve
+IP-CIDR,20.225.156.200/32,no-resolve
+IP-CIDR,20.226.2.110/32,no-resolve
+IP-CIDR,20.226.3.47/32,no-resolve
+IP-CIDR,20.226.19.149/32,no-resolve
+IP-CIDR,20.226.20.169/32,no-resolve
+IP-CIDR,20.226.21.227/32,no-resolve
+IP-CIDR,20.226.25.167/32,no-resolve
+IP-CIDR,20.226.36.119/32,no-resolve
+IP-CIDR,20.226.36.140/32,no-resolve
+IP-CIDR,20.226.38.105/32,no-resolve
+IP-CIDR,20.226.40.52/32,no-resolve
+IP-CIDR,20.226.41.247/32,no-resolve
+IP-CIDR,20.226.42.137/32,no-resolve
+IP-CIDR,20.226.51.38/32,no-resolve
+IP-CIDR,20.226.52.74/32,no-resolve
+IP-CIDR,20.226.74.46/32,no-resolve
+IP-CIDR,20.226.79.66/32,no-resolve
+IP-CIDR,20.226.84.92/32,no-resolve
+IP-CIDR,20.226.86.24/32,no-resolve
+IP-CIDR,20.226.88.108/32,no-resolve
+IP-CIDR,20.226.89.95/32,no-resolve
+IP-CIDR,20.226.102.146/32,no-resolve
+IP-CIDR,20.226.104.46/32,no-resolve
+IP-CIDR,20.226.124.254/32,no-resolve
+IP-CIDR,20.226.126.241/32,no-resolve
+IP-CIDR,20.229.39.45/32,no-resolve
+IP-CIDR,20.229.39.104/32,no-resolve
+IP-CIDR,20.230.47.206/32,no-resolve
+IP-CIDR,20.230.143.90/32,no-resolve
+IP-CIDR,20.234.111.90/32,no-resolve
+IP-CIDR,20.236.64.56/32,no-resolve
+IP-CIDR,20.236.106.138/32,no-resolve
+IP-CIDR,20.236.141.128/32,no-resolve
+IP-CIDR,20.237.207.200/32,no-resolve
+IP-CIDR,20.240.247.233/32,no-resolve
+IP-CIDR,20.242.22.99/32,no-resolve
+IP-CIDR,20.242.88.209/32,no-resolve
+IP-CIDR,20.242.106.26/32,no-resolve
+IP-CIDR,20.245.11.12/32,no-resolve
+IP-CIDR,20.245.239.248/32,no-resolve
+IP-CIDR,20.246.3.13/32,no-resolve
+IP-CIDR,20.248.121.10/32,no-resolve
+IP-CIDR,20.250.8.66/32,no-resolve
+IP-CIDR,20.253.201.211/32,no-resolve
+IP-CIDR,23.100.36.27/32,no-resolve
+IP-CIDR,23.100.103.59/32,no-resolve
+IP-CIDR,23.101.123.148/32,no-resolve
+IP-CIDR,23.101.216.138/32,no-resolve
+IP-CIDR,23.101.226.95/32,no-resolve
+IP-CIDR,40.64.120.63/32,no-resolve
+IP-CIDR,40.75.170.15/32,no-resolve
+IP-CIDR,40.112.161.169/32,no-resolve
+IP-CIDR,40.115.140.113/32,no-resolve
+IP-CIDR,40.115.143.140/32,no-resolve
+IP-CIDR,40.118.236.137/32,no-resolve
+IP-CIDR,40.124.7.113/32,no-resolve
+IP-CIDR,48.193.40.95/32,no-resolve
+IP-CIDR,48.193.41.10/32,no-resolve
+IP-CIDR,48.193.41.165/32,no-resolve
+IP-CIDR,48.193.46.27/32,no-resolve
+IP-CIDR,48.193.47.255/32,no-resolve
+IP-CIDR,51.4.112.173/32,no-resolve
+IP-CIDR,51.57.68.153/32,no-resolve
+IP-CIDR,51.57.79.182/32,no-resolve
+IP-CIDR,51.57.168.20/32,no-resolve
+IP-CIDR,51.103.128.240/32,no-resolve
+IP-CIDR,51.104.228.147/32,no-resolve
+IP-CIDR,51.105.39.183/32,no-resolve
+IP-CIDR,51.107.168.125/32,no-resolve
+IP-CIDR,51.107.175.203/32,no-resolve
+IP-CIDR,51.107.225.131/32,no-resolve
+IP-CIDR,51.107.238.19/32,no-resolve
+IP-CIDR,51.107.238.43/32,no-resolve
+IP-CIDR,51.116.3.148/32,no-resolve
+IP-CIDR,51.116.3.174/32,no-resolve
+IP-CIDR,51.116.3.178/32,no-resolve
+IP-CIDR,51.116.3.185/32,no-resolve
+IP-CIDR,51.116.82.1/32,no-resolve
+IP-CIDR,51.116.84.241/32,no-resolve
+IP-CIDR,51.116.89.99/32,no-resolve
+IP-CIDR,51.116.89.102/32,no-resolve
+IP-CIDR,51.116.220.101/32,no-resolve
+IP-CIDR,52.140.124.30/32,no-resolve
+IP-CIDR,52.140.192.106/32,no-resolve
+IP-CIDR,52.141.0.43/32,no-resolve
+IP-CIDR,52.141.4.85/32,no-resolve
+IP-CIDR,52.141.4.125/32,no-resolve
+IP-CIDR,52.141.64.228/32,no-resolve
+IP-CIDR,52.143.181.161/32,no-resolve
+IP-CIDR,52.148.5.163/32,no-resolve
+IP-CIDR,52.150.160.195/32,no-resolve
+IP-CIDR,52.150.164.49/32,no-resolve
+IP-CIDR,52.157.177.65/32,no-resolve
+IP-CIDR,52.159.141.180/32,no-resolve
+IP-CIDR,52.161.44.89/32,no-resolve
+IP-CIDR,52.173.68.32/32,no-resolve
+IP-CIDR,52.173.106.93/32,no-resolve
+IP-CIDR,52.180.153.90/32,no-resolve
+IP-CIDR,52.182.134.239/32,no-resolve
+IP-CIDR,52.187.232.160/32,no-resolve
+IP-CIDR,52.188.65.158/32,no-resolve
+IP-CIDR,52.188.105.61/32,no-resolve
+IP-CIDR,52.188.151.95/32,no-resolve
+IP-CIDR,52.190.199.20/32,no-resolve
+IP-CIDR,52.225.92.238/32,no-resolve
+IP-CIDR,52.230.89.145/32,no-resolve
+IP-CIDR,52.233.237.91/32,no-resolve
+IP-CIDR,52.233.253.172/32,no-resolve
+IP-CIDR,52.234.45.139/32,no-resolve
+IP-CIDR,52.236.51.132/32,no-resolve
+IP-CIDR,52.237.113.253/32,no-resolve
+IP-CIDR,52.241.6.99/32,no-resolve
+IP-CIDR,52.243.62.231/32,no-resolve
+IP-CIDR,52.247.69.68/32,no-resolve
+IP-CIDR,52.253.104.78/32,no-resolve
+IP-CIDR,52.253.109.90/32,no-resolve
+IP-CIDR,52.253.109.199/32,no-resolve
+IP-CIDR,57.154.22.182/32,no-resolve
+IP-CIDR,57.154.34.112/32,no-resolve
+IP-CIDR,57.154.34.216/32,no-resolve
+IP-CIDR,57.154.40.120/32,no-resolve
+IP-CIDR,57.154.42.34/32,no-resolve
+IP-CIDR,57.154.51.173/32,no-resolve
+IP-CIDR,57.154.55.99/32,no-resolve
+IP-CIDR,57.154.65.61/32,no-resolve
+IP-CIDR,57.154.67.255/32,no-resolve
+IP-CIDR,57.156.64.73/32,no-resolve
+IP-CIDR,64.236.175.115/32,no-resolve
+IP-CIDR,68.155.152.41/32,no-resolve
+IP-CIDR,68.221.67.93/32,no-resolve
+IP-CIDR,68.221.70.192/32,no-resolve
+IP-CIDR,68.221.76.47/32,no-resolve
+IP-CIDR,68.221.176.216/32,no-resolve
+IP-CIDR,68.221.200.92/32,no-resolve
+IP-CIDR,70.153.83.155/32,no-resolve
+IP-CIDR,70.153.147.32/32,no-resolve
+IP-CIDR,70.153.147.96/32,no-resolve
+IP-CIDR,70.153.148.19/32,no-resolve
+IP-CIDR,70.153.150.120/32,no-resolve
+IP-CIDR,70.153.151.108/32,no-resolve
+IP-CIDR,70.153.151.223/32,no-resolve
+IP-CIDR,70.153.184.76/32,no-resolve
+IP-CIDR,72.146.20.246/32,no-resolve
+IP-CIDR,72.146.45.116/32,no-resolve
+IP-CIDR,74.7.32.33/32,no-resolve
+IP-CIDR,74.7.32.69/32,no-resolve
+IP-CIDR,74.7.32.190/32,no-resolve
+IP-CIDR,74.7.32.207/32,no-resolve
+IP-CIDR,74.7.33.71/32,no-resolve
+IP-CIDR,74.7.33.139/32,no-resolve
+IP-CIDR,74.7.33.140/32,no-resolve
+IP-CIDR,74.7.105.82/32,no-resolve
+IP-CIDR,74.152.48.241/32,no-resolve
+IP-CIDR,74.152.49.125/32,no-resolve
+IP-CIDR,74.152.64.2/32,no-resolve
+IP-CIDR,74.152.64.218/32,no-resolve
+IP-CIDR,74.152.66.187/32,no-resolve
+IP-CIDR,74.152.67.132/32,no-resolve
+IP-CIDR,74.152.68.175/32,no-resolve
+IP-CIDR,74.159.28.251/32,no-resolve
+IP-CIDR,74.159.51.54/32,no-resolve
+IP-CIDR,74.159.51.124/32,no-resolve
+IP-CIDR,74.225.202.57/32,no-resolve
+IP-CIDR,74.225.219.218/32,no-resolve
+IP-CIDR,74.234.97.129/32,no-resolve
+IP-CIDR,74.248.19.80/32,no-resolve
+IP-CIDR,74.248.21.91/32,no-resolve
+IP-CIDR,74.248.21.95/32,no-resolve
+IP-CIDR,74.248.32.218/32,no-resolve
+IP-CIDR,74.248.34.11/32,no-resolve
+IP-CIDR,74.248.35.12/32,no-resolve
+IP-CIDR,74.248.35.102/32,no-resolve
+IP-CIDR,74.248.35.125/32,no-resolve
+IP-CIDR,74.248.36.40/32,no-resolve
+IP-CIDR,74.248.39.132/32,no-resolve
+IP-CIDR,74.248.120.121/32,no-resolve
+IP-CIDR,74.248.132.250/32,no-resolve
+IP-CIDR,74.248.133.172/32,no-resolve
+IP-CIDR,74.248.136.89/32,no-resolve
+IP-CIDR,74.248.148.7/32,no-resolve
+IP-CIDR,74.249.207.14/32,no-resolve
+IP-CIDR,74.249.241.198/32,no-resolve
+IP-CIDR,74.249.249.6/32,no-resolve
+IP-CIDR,85.211.179.105/32,no-resolve
+IP-CIDR,85.211.180.16/32,no-resolve
+IP-CIDR,85.211.180.65/32,no-resolve
+IP-CIDR,85.211.181.109/32,no-resolve
+IP-CIDR,85.211.181.129/32,no-resolve
+IP-CIDR,85.211.182.61/32,no-resolve
+IP-CIDR,85.211.193.130/32,no-resolve
+IP-CIDR,85.211.195.125/32,no-resolve
+IP-CIDR,85.211.240.84/32,no-resolve
+IP-CIDR,85.211.241.13/32,no-resolve
+IP-CIDR,85.211.245.237/32,no-resolve
+IP-CIDR,85.211.247.9/32,no-resolve
+IP-CIDR,102.37.57.54/32,no-resolve
+IP-CIDR,104.211.77.132/32,no-resolve
+IP-CIDR,104.211.223.134/32,no-resolve
+IP-CIDR,104.215.78.209/32,no-resolve
+IP-CIDR,104.215.182.146/32,no-resolve
+IP-CIDR,128.24.72.208/32,no-resolve
+IP-CIDR,128.24.89.254/32,no-resolve
+IP-CIDR,128.203.193.150/32,no-resolve
+IP-CIDR,130.33.52.154/32,no-resolve
+IP-CIDR,130.131.63.28/32,no-resolve
+IP-CIDR,130.131.193.230/32,no-resolve
+IP-CIDR,130.131.217.150/32,no-resolve
+IP-CIDR,130.131.242.81/32,no-resolve
+IP-CIDR,132.196.3.237/32,no-resolve
+IP-CIDR,132.196.88.56/32,no-resolve
+IP-CIDR,134.138.40.29/32,no-resolve
+IP-CIDR,134.138.48.99/32,no-resolve
+IP-CIDR,134.138.48.132/32,no-resolve
+IP-CIDR,134.138.48.156/32,no-resolve
+IP-CIDR,134.138.48.161/32,no-resolve
+IP-CIDR,134.138.48.201/32,no-resolve
+IP-CIDR,134.138.48.220/32,no-resolve
+IP-CIDR,134.138.49.186/32,no-resolve
+IP-CIDR,134.138.49.230/32,no-resolve
+IP-CIDR,134.138.49.233/32,no-resolve
+IP-CIDR,134.138.50.85/32,no-resolve
+IP-CIDR,134.138.50.120/31,no-resolve
+IP-CIDR,134.138.50.163/32,no-resolve
+IP-CIDR,134.138.50.173/32,no-resolve
+IP-CIDR,134.138.50.190/32,no-resolve
+IP-CIDR,134.138.50.236/32,no-resolve
+IP-CIDR,134.138.52.114/32,no-resolve
+IP-CIDR,134.138.52.187/32,no-resolve
+IP-CIDR,134.138.52.195/32,no-resolve
+IP-CIDR,134.138.56.252/32,no-resolve
+IP-CIDR,134.138.58.111/32,no-resolve
+IP-CIDR,135.119.54.176/32,no-resolve
+IP-CIDR,135.220.40.201/32,no-resolve
+IP-CIDR,135.225.27.170/32,no-resolve
+IP-CIDR,135.234.25.52/32,no-resolve
+IP-CIDR,135.234.31.165/32,no-resolve
+IP-CIDR,137.116.45.81/32,no-resolve
+IP-CIDR,138.91.23.93/32,no-resolve
+IP-CIDR,157.55.172.231/32,no-resolve
+IP-CIDR,158.158.7.57/32,no-resolve
+IP-CIDR,158.158.7.114/32,no-resolve
+IP-CIDR,158.158.35.12/32,no-resolve
+IP-CIDR,158.158.35.89/32,no-resolve
+IP-CIDR,158.158.43.147/32,no-resolve
+IP-CIDR,158.158.44.48/32,no-resolve
+IP-CIDR,158.158.47.203/32,no-resolve
+IP-CIDR,158.158.50.123/32,no-resolve
+IP-CIDR,158.158.54.76/32,no-resolve
+IP-CIDR,158.158.72.151/32,no-resolve
+IP-CIDR,158.158.72.175/32,no-resolve
+IP-CIDR,158.158.72.202/32,no-resolve
+IP-CIDR,158.158.96.28/32,no-resolve
+IP-CIDR,158.158.98.53/32,no-resolve
+IP-CIDR,158.158.101.5/32,no-resolve
+IP-CIDR,158.158.104.5/32,no-resolve
+IP-CIDR,172.128.34.220/31,no-resolve
+IP-CIDR,172.128.34.224/31,no-resolve
+IP-CIDR,172.132.24.11/32,no-resolve
+IP-CIDR,172.166.108.88/32,no-resolve
+IP-CIDR,172.167.99.101/32,no-resolve
+IP-CIDR,172.169.250.133/32,no-resolve
+IP-CIDR,172.171.96.166/32,no-resolve
+IP-CIDR,172.172.179.197/32,no-resolve
+IP-CIDR,172.173.91.17/32,no-resolve
+IP-CIDR,172.176.115.233/32,no-resolve
+IP-CIDR,172.178.132.252/32,no-resolve
+IP-CIDR,172.182.200.81/32,no-resolve
+IP-CIDR,172.182.215.141/32,no-resolve
+IP-CIDR,172.182.234.92/32,no-resolve
+IP-CIDR,172.183.195.174/32,no-resolve
+IP-CIDR,172.184.108.82/32,no-resolve
+IP-CIDR,172.184.136.176/32,no-resolve
+IP-CIDR,172.184.143.123/32,no-resolve
+IP-CIDR,172.184.169.167/32,no-resolve
+IP-CIDR,172.184.171.201/32,no-resolve
+IP-CIDR,172.196.32.32/32,no-resolve
+IP-CIDR,172.196.34.164/32,no-resolve
+IP-CIDR,172.196.35.221/32,no-resolve
+IP-CIDR,172.196.41.217/32,no-resolve
+IP-CIDR,172.196.43.61/32,no-resolve
+IP-CIDR,172.196.43.82/32,no-resolve
+IP-CIDR,172.196.43.226/32,no-resolve
+IP-CIDR,172.196.50.223/32,no-resolve
+IP-CIDR,172.197.201.61/32,no-resolve
+IP-CIDR,172.198.68.82/32,no-resolve
+IP-CIDR,172.198.75.176/32,no-resolve
+IP-CIDR,172.198.138.215/32,no-resolve
+IP-CIDR,172.198.138.218/32,no-resolve
+IP-CIDR,172.198.153.202/32,no-resolve
+IP-CIDR,172.200.47.199/32,no-resolve
+IP-CIDR,172.201.49.197/32,no-resolve
+IP-CIDR,172.202.13.99/32,no-resolve
+IP-CIDR,172.202.23.232/32,no-resolve
+IP-CIDR,172.202.37.233/32,no-resolve
+IP-CIDR,172.202.168.144/32,no-resolve
+IP-CIDR,172.202.169.179/32,no-resolve
+IP-CIDR,172.202.198.115/32,no-resolve
+IP-CIDR,172.202.198.128/32,no-resolve
+IP-CIDR,172.202.200.15/32,no-resolve
+IP-CIDR,172.203.39.49/32,no-resolve
+IP-CIDR,172.204.24.194/32,no-resolve
+IP-CIDR,172.204.25.108/32,no-resolve
+IP-CIDR,172.204.26.187/32,no-resolve
+IP-CIDR,172.204.26.194/32,no-resolve
+IP-CIDR,172.204.27.223/32,no-resolve
+IP-CIDR,172.207.173.200/32,no-resolve
+IP-CIDR,172.212.162.141/32,no-resolve
+IP-CIDR,172.212.177.184/32,no-resolve
+IP-CIDR,172.212.183.151/32,no-resolve
+IP-CIDR,172.212.186.208/32,no-resolve
+IP-CIDR,172.213.16.221/32,no-resolve
+IP-CIDR,172.213.138.180/32,no-resolve
+IP-CIDR,172.214.226.198/32,no-resolve
+IP-CIDR,172.214.254.250/32,no-resolve
+IP-CIDR,172.215.136.137/32,no-resolve
+IP-CIDR,191.232.51.120/32,no-resolve
+IP-CIDR,191.232.190.216/32,no-resolve
+IP-CIDR,191.232.198.181/32,no-resolve
+IP-CIDR,191.232.233.88/32,no-resolve
+IP-CIDR,191.233.251.27/32,no-resolve
+IP-CIDR,191.235.237.21/32,no-resolve
+IP-CIDR,191.237.250.152/32,no-resolve
+IP-CIDR,191.239.243.128/32,no-resolve
+IP-ASN,399358
+
+# Full license text follows.
+# GNU AFFERO GENERAL PUBLIC LICENSE
+#                        Version 3, 19 November 2007
+#
+#  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+#  Everyone is permitted to copy and distribute verbatim copies
+#  of this license document, but changing it is not allowed.
+#
+#                             Preamble
+#
+#   The GNU Affero General Public License is a free, copyleft license for
+# software and other kinds of works, specifically designed to ensure
+# cooperation with the community in the case of network server software.
+#
+#   The licenses for most software and other practical works are designed
+# to take away your freedom to share and change the works.  By contrast,
+# our General Public Licenses are intended to guarantee your freedom to
+# share and change all versions of a program--to make sure it remains free
+# software for all its users.
+#
+#   When we speak of free software, we are referring to freedom, not
+# price.  Our General Public Licenses are designed to make sure that you
+# have the freedom to distribute copies of free software (and charge for
+# them if you wish), that you receive source code or can get it if you
+# want it, that you can change the software or use pieces of it in new
+# free programs, and that you know you can do these things.
+#
+#   Developers that use our General Public Licenses protect your rights
+# with two steps: (1) assert copyright on the software, and (2) offer
+# you this License which gives you legal permission to copy, distribute
+# and/or modify the software.
+#
+#   A secondary benefit of defending all users' freedom is that
+# improvements made in alternate versions of the program, if they
+# receive widespread use, become available for other developers to
+# incorporate.  Many developers of free software are heartened and
+# encouraged by the resulting cooperation.  However, in the case of
+# software used on network servers, this result may fail to come about.
+# The GNU General Public License permits making a modified version and
+# letting the public access it on a server without ever releasing its
+# source code to the public.
+#
+#   The GNU Affero General Public License is designed specifically to
+# ensure that, in such cases, the modified source code becomes available
+# to the community.  It requires the operator of a network server to
+# provide the source code of the modified version running there to the
+# users of that server.  Therefore, public use of a modified version, on
+# a publicly accessible server, gives the public access to the source
+# code of the modified version.
+#
+#   An older license, called the Affero General Public License and
+# published by Affero, was designed to accomplish similar goals.  This is
+# a different license, not a version of the Affero GPL, but Affero has
+# released a new version of the Affero GPL which permits relicensing under
+# this license.
+#
+#   The precise terms and conditions for copying, distribution and
+# modification follow.
+#
+#                        TERMS AND CONDITIONS
+#
+#   0. Definitions.
+#
+#   "This License" refers to version 3 of the GNU Affero General Public License.
+#
+#   "Copyright" also means copyright-like laws that apply to other kinds of
+# works, such as semiconductor masks.
+#
+#   "The Program" refers to any copyrightable work licensed under this
+# License.  Each licensee is addressed as "you".  "Licensees" and
+# "recipients" may be individuals or organizations.
+#
+#   To "modify" a work means to copy from or adapt all or part of the work
+# in a fashion requiring copyright permission, other than the making of an
+# exact copy.  The resulting work is called a "modified version" of the
+# earlier work or a work "based on" the earlier work.
+#
+#   A "covered work" means either the unmodified Program or a work based
+# on the Program.
+#
+#   To "propagate" a work means to do anything with it that, without
+# permission, would make you directly or secondarily liable for
+# infringement under applicable copyright law, except executing it on a
+# computer or modifying a private copy.  Propagation includes copying,
+# distribution (with or without modification), making available to the
+# public, and in some countries other activities as well.
+#
+#   To "convey" a work means any kind of propagation that enables other
+# parties to make or receive copies.  Mere interaction with a user through
+# a computer network, with no transfer of a copy, is not conveying.
+#
+#   An interactive user interface displays "Appropriate Legal Notices"
+# to the extent that it includes a convenient and prominently visible
+# feature that (1) displays an appropriate copyright notice, and (2)
+# tells the user that there is no warranty for the work (except to the
+# extent that warranties are provided), that licensees may convey the
+# work under this License, and how to view a copy of this License.  If
+# the interface presents a list of user commands or options, such as a
+# menu, a prominent item in the list meets this criterion.
+#
+#   1. Source Code.
+#
+#   The "source code" for a work means the preferred form of the work
+# for making modifications to it.  "Object code" means any non-source
+# form of a work.
+#
+#   A "Standard Interface" means an interface that either is an official
+# standard defined by a recognized standards body, or, in the case of
+# interfaces specified for a particular programming language, one that
+# is widely used among developers working in that language.
+#
+#   The "System Libraries" of an executable work include anything, other
+# than the work as a whole, that (a) is included in the normal form of
+# packaging a Major Component, but which is not part of that Major
+# Component, and (b) serves only to enable use of the work with that
+# Major Component, or to implement a Standard Interface for which an
+# implementation is available to the public in source code form.  A
+# "Major Component", in this context, means a major essential component
+# (kernel, window system, and so on) of the specific operating system
+# (if any) on which the executable work runs, or a compiler used to
+# produce the work, or an object code interpreter used to run it.
+#
+#   The "Corresponding Source" for a work in object code form means all
+# the source code needed to generate, install, and (for an executable
+# work) run the object code and to modify the work, including scripts to
+# control those activities.  However, it does not include the work's
+# System Libraries, or general-purpose tools or generally available free
+# programs which are used unmodified in performing those activities but
+# which are not part of the work.  For example, Corresponding Source
+# includes interface definition files associated with source files for
+# the work, and the source code for shared libraries and dynamically
+# linked subprograms that the work is specifically designed to require,
+# such as by intimate data communication or control flow between those
+# subprograms and other parts of the work.
+#
+#   The Corresponding Source need not include anything that users
+# can regenerate automatically from other parts of the Corresponding
+# Source.
+#
+#   The Corresponding Source for a work in source code form is that
+# same work.
+#
+#   2. Basic Permissions.
+#
+#   All rights granted under this License are granted for the term of
+# copyright on the Program, and are irrevocable provided the stated
+# conditions are met.  This License explicitly affirms your unlimited
+# permission to run the unmodified Program.  The output from running a
+# covered work is covered by this License only if the output, given its
+# content, constitutes a covered work.  This License acknowledges your
+# rights of fair use or other equivalent, as provided by copyright law.
+#
+#   You may make, run and propagate covered works that you do not
+# convey, without conditions so long as your license otherwise remains
+# in force.  You may convey covered works to others for the sole purpose
+# of having them make modifications exclusively for you, or provide you
+# with facilities for running those works, provided that you comply with
+# the terms of this License in conveying all material for which you do
+# not control copyright.  Those thus making or running the covered works
+# for you must do so exclusively on your behalf, under your direction
+# and control, on terms that prohibit them from making any copies of
+# your copyrighted material outside their relationship with you.
+#
+#   Conveying under any other circumstances is permitted solely under
+# the conditions stated below.  Sublicensing is not allowed; section 10
+# makes it unnecessary.
+#
+#   3. Protecting Users' Legal Rights From Anti-Circumvention Law.
+#
+#   No covered work shall be deemed part of an effective technological
+# measure under any applicable law fulfilling obligations under article
+# 11 of the WIPO copyright treaty adopted on 20 December 1996, or
+# similar laws prohibiting or restricting circumvention of such
+# measures.
+#
+#   When you convey a covered work, you waive any legal power to forbid
+# circumvention of technological measures to the extent such circumvention
+# is effected by exercising rights under this License with respect to
+# the covered work, and you disclaim any intention to limit operation or
+# modification of the work as a means of enforcing, against the work's
+# users, your or third parties' legal rights to forbid circumvention of
+# technological measures.
+#
+#   4. Conveying Verbatim Copies.
+#
+#   You may convey verbatim copies of the Program's source code as you
+# receive it, in any medium, provided that you conspicuously and
+# appropriately publish on each copy an appropriate copyright notice;
+# keep intact all notices stating that this License and any
+# non-permissive terms added in accord with section 7 apply to the code;
+# keep intact all notices of the absence of any warranty; and give all
+# recipients a copy of this License along with the Program.
+#
+#   You may charge any price or no price for each copy that you convey,
+# and you may offer support or warranty protection for a fee.
+#
+#   5. Conveying Modified Source Versions.
+#
+#   You may convey a work based on the Program, or the modifications to
+# produce it from the Program, in the form of source code under the
+# terms of section 4, provided that you also meet all of these conditions:
+#
+#     a) The work must carry prominent notices stating that you modified
+#     it, and giving a relevant date.
+#
+#     b) The work must carry prominent notices stating that it is
+#     released under this License and any conditions added under section
+#     7.  This requirement modifies the requirement in section 4 to
+#     "keep intact all notices".
+#
+#     c) You must license the entire work, as a whole, under this
+#     License to anyone who comes into possession of a copy.  This
+#     License will therefore apply, along with any applicable section 7
+#     additional terms, to the whole of the work, and all its parts,
+#     regardless of how they are packaged.  This License gives no
+#     permission to license the work in any other way, but it does not
+#     invalidate such permission if you have separately received it.
+#
+#     d) If the work has interactive user interfaces, each must display
+#     Appropriate Legal Notices; however, if the Program has interactive
+#     interfaces that do not display Appropriate Legal Notices, your
+#     work need not make them do so.
+#
+#   A compilation of a covered work with other separate and independent
+# works, which are not by their nature extensions of the covered work,
+# and which are not combined with it such as to form a larger program,
+# in or on a volume of a storage or distribution medium, is called an
+# "aggregate" if the compilation and its resulting copyright are not
+# used to limit the access or legal rights of the compilation's users
+# beyond what the individual works permit.  Inclusion of a covered work
+# in an aggregate does not cause this License to apply to the other
+# parts of the aggregate.
+#
+#   6. Conveying Non-Source Forms.
+#
+#   You may convey a covered work in object code form under the terms
+# of sections 4 and 5, provided that you also convey the
+# machine-readable Corresponding Source under the terms of this License,
+# in one of these ways:
+#
+#     a) Convey the object code in, or embodied in, a physical product
+#     (including a physical distribution medium), accompanied by the
+#     Corresponding Source fixed on a durable physical medium
+#     customarily used for software interchange.
+#
+#     b) Convey the object code in, or embodied in, a physical product
+#     (including a physical distribution medium), accompanied by a
+#     written offer, valid for at least three years and valid for as
+#     long as you offer spare parts or customer support for that product
+#     model, to give anyone who possesses the object code either (1) a
+#     copy of the Corresponding Source for all the software in the
+#     product that is covered by this License, on a durable physical
+#     medium customarily used for software interchange, for a price no
+#     more than your reasonable cost of physically performing this
+#     conveying of source, or (2) access to copy the
+#     Corresponding Source from a network server at no charge.
+#
+#     c) Convey individual copies of the object code with a copy of the
+#     written offer to provide the Corresponding Source.  This
+#     alternative is allowed only occasionally and noncommercially, and
+#     only if you received the object code with such an offer, in accord
+#     with subsection 6b.
+#
+#     d) Convey the object code by offering access from a designated
+#     place (gratis or for a charge), and offer equivalent access to the
+#     Corresponding Source in the same way through the same place at no
+#     further charge.  You need not require recipients to copy the
+#     Corresponding Source along with the object code.  If the place to
+#     copy the object code is a network server, the Corresponding Source
+#     may be on a different server (operated by you or a third party)
+#     that supports equivalent copying facilities, provided you maintain
+#     clear directions next to the object code saying where to find the
+#     Corresponding Source.  Regardless of what server hosts the
+#     Corresponding Source, you remain obligated to ensure that it is
+#     available for as long as needed to satisfy these requirements.
+#
+#     e) Convey the object code using peer-to-peer transmission, provided
+#     you inform other peers where the object code and Corresponding
+#     Source of the work are being offered to the general public at no
+#     charge under subsection 6d.
+#
+#   A separable portion of the object code, whose source code is excluded
+# from the Corresponding Source as a System Library, need not be
+# included in conveying the object code work.
+#
+#   A "User Product" is either (1) a "consumer product", which means any
+# tangible personal property which is normally used for personal, family,
+# or household purposes, or (2) anything designed or sold for incorporation
+# into a dwelling.  In determining whether a product is a consumer product,
+# doubtful cases shall be resolved in favor of coverage.  For a particular
+# product received by a particular user, "normally used" refers to a
+# typical or common use of that class of product, regardless of the status
+# of the particular user or of the way in which the particular user
+# actually uses, or expects or is expected to use, the product.  A product
+# is a consumer product regardless of whether the product has substantial
+# commercial, industrial or non-consumer uses, unless such uses represent
+# the only significant mode of use of the product.
+#
+#   "Installation Information" for a User Product means any methods,
+# procedures, authorization keys, or other information required to install
+# and execute modified versions of a covered work in that User Product from
+# a modified version of its Corresponding Source.  The information must
+# suffice to ensure that the continued functioning of the modified object
+# code is in no case prevented or interfered with solely because
+# modification has been made.
+#
+#   If you convey an object code work under this section in, or with, or
+# specifically for use in, a User Product, and the conveying occurs as
+# part of a transaction in which the right of possession and use of the
+# User Product is transferred to the recipient in perpetuity or for a
+# fixed term (regardless of how the transaction is characterized), the
+# Corresponding Source conveyed under this section must be accompanied
+# by the Installation Information.  But this requirement does not apply
+# if neither you nor any third party retains the ability to install
+# modified object code on the User Product (for example, the work has
+# been installed in ROM).
+#
+#   The requirement to provide Installation Information does not include a
+# requirement to continue to provide support service, warranty, or updates
+# for a work that has been modified or installed by the recipient, or for
+# the User Product in which it has been modified or installed.  Access to a
+# network may be denied when the modification itself materially and
+# adversely affects the operation of the network or violates the rules and
+# protocols for communication across the network.
+#
+#   Corresponding Source conveyed, and Installation Information provided,
+# in accord with this section must be in a format that is publicly
+# documented (and with an implementation available to the public in
+# source code form), and must require no special password or key for
+# unpacking, reading or copying.
+#
+#   7. Additional Terms.
+#
+#   "Additional permissions" are terms that supplement the terms of this
+# License by making exceptions from one or more of its conditions.
+# Additional permissions that are applicable to the entire Program shall
+# be treated as though they were included in this License, to the extent
+# that they are valid under applicable law.  If additional permissions
+# apply only to part of the Program, that part may be used separately
+# under those permissions, but the entire Program remains governed by
+# this License without regard to the additional permissions.
+#
+#   When you convey a copy of a covered work, you may at your option
+# remove any additional permissions from that copy, or from any part of
+# it.  (Additional permissions may be written to require their own
+# removal in certain cases when you modify the work.)  You may place
+# additional permissions on material, added by you to a covered work,
+# for which you have or can give appropriate copyright permission.
+#
+#   Notwithstanding any other provision of this License, for material you
+# add to a covered work, you may (if authorized by the copyright holders of
+# that material) supplement the terms of this License with terms:
+#
+#     a) Disclaiming warranty or limiting liability differently from the
+#     terms of sections 15 and 16 of this License; or
+#
+#     b) Requiring preservation of specified reasonable legal notices or
+#     author attributions in that material or in the Appropriate Legal
+#     Notices displayed by works containing it; or
+#
+#     c) Prohibiting misrepresentation of the origin of that material, or
+#     requiring that modified versions of such material be marked in
+#     reasonable ways as different from the original version; or
+#
+#     d) Limiting the use for publicity purposes of names of licensors or
+#     authors of the material; or
+#
+#     e) Declining to grant rights under trademark law for use of some
+#     trade names, trademarks, or service marks; or
+#
+#     f) Requiring indemnification of licensors and authors of that
+#     material by anyone who conveys the material (or modified versions of
+#     it) with contractual assumptions of liability to the recipient, for
+#     any liability that these contractual assumptions directly impose on
+#     those licensors and authors.
+#
+#   All other non-permissive additional terms are considered "further
+# restrictions" within the meaning of section 10.  If the Program as you
+# received it, or any part of it, contains a notice stating that it is
+# governed by this License along with a term that is a further
+# restriction, you may remove that term.  If a license document contains
+# a further restriction but permits relicensing or conveying under this
+# License, you may add to a covered work material governed by the terms
+# of that license document, provided that the further restriction does
+# not survive such relicensing or conveying.
+#
+#   If you add terms to a covered work in accord with this section, you
+# must place, in the relevant source files, a statement of the
+# additional terms that apply to those files, or a notice indicating
+# where to find the applicable terms.
+#
+#   Additional terms, permissive or non-permissive, may be stated in the
+# form of a separately written license, or stated as exceptions;
+# the above requirements apply either way.
+#
+#   8. Termination.
+#
+#   You may not propagate or modify a covered work except as expressly
+# provided under this License.  Any attempt otherwise to propagate or
+# modify it is void, and will automatically terminate your rights under
+# this License (including any patent licenses granted under the third
+# paragraph of section 11).
+#
+#   However, if you cease all violation of this License, then your
+# license from a particular copyright holder is reinstated (a)
+# provisionally, unless and until the copyright holder explicitly and
+# finally terminates your license, and (b) permanently, if the copyright
+# holder fails to notify you of the violation by some reasonable means
+# prior to 60 days after the cessation.
+#
+#   Moreover, your license from a particular copyright holder is
+# reinstated permanently if the copyright holder notifies you of the
+# violation by some reasonable means, this is the first time you have
+# received notice of violation of this License (for any work) from that
+# copyright holder, and you cure the violation prior to 30 days after
+# your receipt of the notice.
+#
+#   Termination of your rights under this section does not terminate the
+# licenses of parties who have received copies or rights from you under
+# this License.  If your rights have been terminated and not permanently
+# reinstated, you do not qualify to receive new licenses for the same
+# material under section 10.
+#
+#   9. Acceptance Not Required for Having Copies.
+#
+#   You are not required to accept this License in order to receive or
+# run a copy of the Program.  Ancillary propagation of a covered work
+# occurring solely as a consequence of using peer-to-peer transmission
+# to receive a copy likewise does not require acceptance.  However,
+# nothing other than this License grants you permission to propagate or
+# modify any covered work.  These actions infringe copyright if you do
+# not accept this License.  Therefore, by modifying or propagating a
+# covered work, you indicate your acceptance of this License to do so.
+#
+#   10. Automatic Licensing of Downstream Recipients.
+#
+#   Each time you convey a covered work, the recipient automatically
+# receives a license from the original licensors, to run, modify and
+# propagate that work, subject to this License.  You are not responsible
+# for enforcing compliance by third parties with this License.
+#
+#   An "entity transaction" is a transaction transferring control of an
+# organization, or substantially all assets of one, or subdividing an
+# organization, or merging organizations.  If propagation of a covered
+# work results from an entity transaction, each party to that
+# transaction who receives a copy of the work also receives whatever
+# licenses to the work the party's predecessor in interest had or could
+# give under the previous paragraph, plus a right to possession of the
+# Corresponding Source of the work from the predecessor in interest, if
+# the predecessor has it or can get it with reasonable efforts.
+#
+#   You may not impose any further restrictions on the exercise of the
+# rights granted or affirmed under this License.  For example, you may
+# not impose a license fee, royalty, or other charge for exercise of
+# rights granted under this License, and you may not initiate litigation
+# (including a cross-claim or counterclaim in a lawsuit) alleging that
+# any patent claim is infringed by making, using, selling, offering for
+# sale, or importing the Program or any portion of it.
+#
+#   11. Patents.
+#
+#   A "contributor" is a copyright holder who authorizes use under this
+# License of the Program or a work on which the Program is based.  The
+# work thus licensed is called the contributor's "contributor version".
+#
+#   A contributor's "essential patent claims" are all patent claims
+# owned or controlled by the contributor, whether already acquired or
+# hereafter acquired, that would be infringed by some manner, permitted
+# by this License, of making, using, or selling its contributor version,
+# but do not include claims that would be infringed only as a
+# consequence of further modification of the contributor version.  For
+# purposes of this definition, "control" includes the right to grant
+# patent sublicenses in a manner consistent with the requirements of
+# this License.
+#
+#   Each contributor grants you a non-exclusive, worldwide, royalty-free
+# patent license under the contributor's essential patent claims, to
+# make, use, sell, offer for sale, import and otherwise run, modify and
+# propagate the contents of its contributor version.
+#
+#   In the following three paragraphs, a "patent license" is any express
+# agreement or commitment, however denominated, not to enforce a patent
+# (such as an express permission to practice a patent or covenant not to
+# sue for patent infringement).  To "grant" such a patent license to a
+# party means to make such an agreement or commitment not to enforce a
+# patent against the party.
+#
+#   If you convey a covered work, knowingly relying on a patent license,
+# and the Corresponding Source of the work is not available for anyone
+# to copy, free of charge and under the terms of this License, through a
+# publicly available network server or other readily accessible means,
+# then you must either (1) cause the Corresponding Source to be so
+# available, or (2) arrange to deprive yourself of the benefit of the
+# patent license for this particular work, or (3) arrange, in a manner
+# consistent with the requirements of this License, to extend the patent
+# license to downstream recipients.  "Knowingly relying" means you have
+# actual knowledge that, but for the patent license, your conveying the
+# covered work in a country, or your recipient's use of the covered work
+# in a country, would infringe one or more identifiable patents in that
+# country that you have reason to believe are valid.
+#
+#   If, pursuant to or in connection with a single transaction or
+# arrangement, you convey, or propagate by procuring conveyance of, a
+# covered work, and grant a patent license to some of the parties
+# receiving the covered work authorizing them to use, propagate, modify
+# or convey a specific copy of the covered work, then the patent license
+# you grant is automatically extended to all recipients of the covered
+# work and works based on it.
+#
+#   A patent license is "discriminatory" if it does not include within
+# the scope of its coverage, prohibits the exercise of, or is
+# conditioned on the non-exercise of one or more of the rights that are
+# specifically granted under this License.  You may not convey a covered
+# work if you are a party to an arrangement with a third party that is
+# in the business of distributing software, under which you make payment
+# to the third party based on the extent of your activity of conveying
+# the work, and under which the third party grants, to any of the
+# parties who would receive the covered work from you, a discriminatory
+# patent license (a) in connection with copies of the covered work
+# conveyed by you (or copies made from those copies), or (b) primarily
+# for and in connection with specific products or compilations that
+# contain the covered work, unless you entered into that arrangement,
+# or that patent license was granted, prior to 28 March 2007.
+#
+#   Nothing in this License shall be construed as excluding or limiting
+# any implied license or other defenses to infringement that may
+# otherwise be available to you under applicable patent law.
+#
+#   12. No Surrender of Others' Freedom.
+#
+#   If conditions are imposed on you (whether by court order, agreement or
+# otherwise) that contradict the conditions of this License, they do not
+# excuse you from the conditions of this License.  If you cannot convey a
+# covered work so as to satisfy simultaneously your obligations under this
+# License and any other pertinent obligations, then as a consequence you may
+# not convey it at all.  For example, if you agree to terms that obligate you
+# to collect a royalty for further conveying from those to whom you convey
+# the Program, the only way you could satisfy both those terms and this
+# License would be to refrain entirely from conveying the Program.
+#
+#   13. Remote Network Interaction; Use with the GNU General Public License.
+#
+#   Notwithstanding any other provision of this License, if you modify the
+# Program, your modified version must prominently offer all users
+# interacting with it remotely through a computer network (if your version
+# supports such interaction) an opportunity to receive the Corresponding
+# Source of your version by providing access to the Corresponding Source
+# from a network server at no charge, through some standard or customary
+# means of facilitating copying of software.  This Corresponding Source
+# shall include the Corresponding Source for any work covered by version 3
+# of the GNU General Public License that is incorporated pursuant to the
+# following paragraph.
+#
+#   Notwithstanding any other provision of this License, you have
+# permission to link or combine any covered work with a work licensed
+# under version 3 of the GNU General Public License into a single
+# combined work, and to convey the resulting work.  The terms of this
+# License will continue to apply to the part which is the covered work,
+# but the work with which it is combined will remain governed by version
+# 3 of the GNU General Public License.
+#
+#   14. Revised Versions of this License.
+#
+#   The Free Software Foundation may publish revised and/or new versions of
+# the GNU Affero General Public License from time to time.  Such new versions
+# will be similar in spirit to the present version, but may differ in detail to
+# address new problems or concerns.
+#
+#   Each version is given a distinguishing version number.  If the
+# Program specifies that a certain numbered version of the GNU Affero General
+# Public License "or any later version" applies to it, you have the
+# option of following the terms and conditions either of that numbered
+# version or of any later version published by the Free Software
+# Foundation.  If the Program does not specify a version number of the
+# GNU Affero General Public License, you may choose any version ever published
+# by the Free Software Foundation.
+#
+#   If the Program specifies that a proxy can decide which future
+# versions of the GNU Affero General Public License can be used, that proxy's
+# public statement of acceptance of a version permanently authorizes you
+# to choose that version for the Program.
+#
+#   Later license versions may give you additional or different
+# permissions.  However, no additional obligations are imposed on any
+# author or copyright holder as a result of your choosing to follow a
+# later version.
+#
+#   15. Disclaimer of Warranty.
+#
+#   THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY
+# APPLICABLE LAW.  EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT
+# HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY
+# OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO,
+# THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+# PURPOSE.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM
+# IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
+# ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
+#
+#   16. Limitation of Liability.
+#
+#   IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING
+# WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS
+# THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY
+# GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE
+# USE OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF
+# DATA OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD
+# PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS),
+# EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF
+# SUCH DAMAGES.
+#
+#   17. Interpretation of Sections 15 and 16.
+#
+#   If the disclaimer of warranty and limitation of liability provided
+# above cannot be given local legal effect according to their terms,
+# reviewing courts shall apply local law that most closely approximates
+# an absolute waiver of all civil liability in connection with the
+# Program, unless a warranty or assumption of liability accompanies a
+# copy of the Program in return for a fee.
+#
+#                      END OF TERMS AND CONDITIONS
+#
+#             How to Apply These Terms to Your New Programs
+#
+#   If you develop a new program, and you want it to be of the greatest
+# possible use to the public, the best way to achieve this is to make it
+# free software which everyone can redistribute and change under these terms.
+#
+#   To do so, attach the following notices to the program.  It is safest
+# to attach them to the start of each source file to most effectively
+# state the exclusion of warranty; and each file should have at least
+# the "copyright" line and a pointer to where the full notice is found.
+#
+#     <one line to give the program's name and a brief idea of what it does.>
+#     Copyright (C) <year>  <name of author>
+#
+#     This program is free software: you can redistribute it and/or modify
+#     it under the terms of the GNU Affero General Public License as published
+#     by the Free Software Foundation, either version 3 of the License, or
+#     (at your option) any later version.
+#
+#     This program is distributed in the hope that it will be useful,
+#     but WITHOUT ANY WARRANTY; without even the implied warranty of
+#     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+#     GNU Affero General Public License for more details.
+#
+#     You should have received a copy of the GNU Affero General Public License
+#     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+#
+# Also add information on how to contact you by electronic and paper mail.
+#
+#   If your software can interact with users remotely through a computer
+# network, you should also make sure that it provides a way for users to
+# get its source.  For example, if your program is a web application, its
+# interface could display a "Source" link that leads users to an archive
+# of the code.  There are many ways you could offer source, and different
+# solutions will be better for different programs; see section 13 for the
+# specific requirements.
+#
+#   You should also get your employer (if you work as a programmer) or school,
+# if any, to sign a "copyright disclaimer" for the program, if necessary.
+# For more information on this, and how to apply and follow the GNU AGPL, see
+# <https://www.gnu.org/licenses/>.
