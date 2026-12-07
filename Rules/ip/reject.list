@@ -1,13 +1,7 @@
-#########################################
 # Sukka's Ruleset - Anti Bogus Domain
-# Last Updated: 2026-12-01T06:28:30.300Z
-# Size: 779
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# This file contains known addresses that are hijacking NXDOMAIN results returned by DNS servers, and botnet controller IPs.
-#
 # This file contains data from:
 #   - https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 #   - https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt
@@ -33,9 +27,6 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
-#
-# $content-hash-v1$:G3cr-4YOivKk4edeIWTPcvhVlXanDacxF-bFLx8KHZ4$
-#########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,39.107.15.115/32,no-resolve
@@ -815,4 +806,3 @@ IP-ASN,7480
 IP-ASN,61302
 IP-ASN,60539
 IP-ASN,60842
-################## EOF ##################
