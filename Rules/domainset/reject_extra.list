@@ -1,13 +1,7 @@
-#########################################
 # Sukka's Ruleset - Reject Extra
-# Last Updated: 2026-12-06T23:18:59.392Z
-# Size: 359144
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# The domainset supports AD blocking, tracking protection, privacy protection, anti-mining
-#
 # This file contains data from:
 #   - https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 #   - https://cdn.jsdelivr.net/gh/AdguardTeam/cname-trackers@master/data/combined_disguised_ads_justdomains.txt
@@ -32,9 +26,6 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
-#
-# $content-hash-v1$:ktrTzlN-bq0YTmnPL42LpMqhQcoXdqIMS3v_ETgVk7M$
-#########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .4.fo
 .p.de
@@ -359179,4 +359170,3 @@ d3ddidv77grh0f.cloudfront.net
 .euvicperformance-securesharedocument.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev
 .mysharepoint-clickpacksecurefolderauth.securedocumentauthenticationrelay-sharedresourcesverification.workers.dev
 .intermagsecuredportaldocumentauthorization-viaadobeaut.notifyesecuredocs-transcript-outlook-com-s-account.workers.dev
-################## EOF ##################

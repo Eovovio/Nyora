@@ -1,13 +1,7 @@
-#########################################
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-06T23:18:59.392Z
-# Size: 149577
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# The domainset supports AD blocking, tracking protection, privacy protection, anti-mining
-#
 # This file contains data from:
 #   - https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt
 #   - https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt
@@ -17,9 +11,6 @@
 #   - https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 #   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 #   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
-#
-# $content-hash-v1$:yBuZujmQcOAg1SzqbQOaRwOxlU3NZEqVvHc3WZB84Ig$
-#########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .data
 .24.eu
@@ -149597,4 +149588,3 @@ quickaplus-server-api-cn-zhangjiakou.aliyuncs.com
 .ei-api.gwy.ei-elastic-test-amq-1a-006.easyjet.com.edgekey.net.easyjet.com
 .ei-api.gwy.easyjet.com.businessrelationshipregistrationkey.net.easyjet.com
 .opentelemetry-collector.shared-services.us-east-1.general.prod.wildlife.io
-################## EOF ##################

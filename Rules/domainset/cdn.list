@@ -1,15 +1,7 @@
-#########################################
 # Sukka's Ruleset - CDN Domains
-# Last Updated: 2026-12-05T16:16:06.338Z
-# Size: 4704
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# This file contains object storage and static assets CDN domains.
-#
-# $content-hash-v1$:qv9VU0hNbjNVbsqHX5g4Iq0CQLyb4zxBbmzXI3mOC4s$
-#########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 0x0.st
 eep.io
@@ -4714,4 +4706,3 @@ edgestorewebpme-d2hnhfgbgnfmfuha.z01.azurefd.net
 epic-social-social-modules-prod.ol.epicgames.com
 net-fe-static-assets.network-controller.svc.ui.com
 s3-figma-force-client-reloads-production.figma.com
-################## EOF ##################

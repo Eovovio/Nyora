@@ -1,20 +1,11 @@
-#########################################
 # Sukka's Ruleset - Reject Phishing
-# Last Updated: 2026-12-06T23:18:59.392Z
-# Size: 125713
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# The domainset is specifically designed for anti-phishing
-#
 # This file contains data from:
 #   - https://curbengh.github.io/phishing-filter/phishing-filter-domains.txt
 #   - https://phishing.army/download/phishing_army_blocklist.txt
 #   - https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
-#
-# $content-hash-v1$:oIsxrx0QVI2mA2u4_tkV6snhdCLcCJ28K9FaWfaoL38$
-#########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .u.gy
 .y.gy
@@ -125728,4 +125719,3 @@
 .longg-domain-extendeddxxxxxxxxxxxxxxx.top-most-secures-share-screen.documents-via.drives.google.com.hellzing.my.id
 .intermagsecuredportaldocumentauthorization-viaadobeaut.notifyesecuredocs-transcript-outlook-com-s-account.workers.dev
 .paypal.com-us.cgi-bin.webscr.cmd-login-submitdispatch.5885d80a13c0db1f5d8063d3faee8d0b7d80a13c0db1f5d8063d3f.qubetracker.com
-################## EOF ##################

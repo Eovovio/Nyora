@@ -1,15 +1,7 @@
-#########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-05T23:13:50.396Z
-# Size: 3532
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
-#
-# This file contains common speedtest endpoints.
-#
-# $content-hash-v1$:e31xVy0au2uf2Oi5WmjkzwFHusjAr7gFicjanV5mq8U$
-#########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
@@ -3542,4 +3534,3 @@ th1s_rule5et_1s_m4d3_by_5ukk4w_ruleset.skk.moe
 this_ruleset_is_made_by_sukkaw.ruleset.skk.moe
 albuquerque-speedtest.sacredwindcommunications.com
 secretspeedsterserver2364.cpe.nj.crnrstn.comcast.net
-################## EOF ##################
