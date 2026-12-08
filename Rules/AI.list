@@ -1,7 +1,6 @@
 DOMAIN,ai.google.dev
 DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
-DOMAIN,aiplatform.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,antigravity-unleash.goog
@@ -11,14 +10,10 @@ DOMAIN,api.jetbrains.ai
 DOMAIN,bridge.claudeusercontent.com
 DOMAIN,claude.site
 DOMAIN,cloud.zed.dev
-DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,copilot.cloud.microsoft
-DOMAIN,copilot.microsoft.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
 DOMAIN,gateway.ai.cloudflare.com
 DOMAIN,jules.google.com
-DOMAIN,mcp.openrouter.ai
 DOMAIN,openrouter.ai
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,server.codeium.com
@@ -33,10 +28,8 @@ DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clipdrop.co
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
-DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
@@ -47,7 +40,6 @@ DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
-DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,jasper.ai
@@ -56,7 +48,6 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,perplexity.ai
