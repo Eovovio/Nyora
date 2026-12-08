@@ -1,0 +1,5 @@
+#!name=华硕路由器 · 禁止登录跳转
+#!desc=仅拦截华硕登录页自动切换到 www.asusrouter.com 的请求，保留 IP 登录入口。
+
+[URL Rewrite]
+^http://www\.asusrouter\.com(?::80)?/chdom\.json(?:\?|$) _ reject
