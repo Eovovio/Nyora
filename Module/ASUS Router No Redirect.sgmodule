@@ -1,0 +1,6 @@
+#!name=ASUS Router
+#!author=Acher
+#!desc=禁止华硕路由器登录页自动切换
+#!category=Mystic
+[URL Rewrite]
+^http://www\.asusrouter\.com(?::80)?/chdom\.json(?:\?|$) _ reject
