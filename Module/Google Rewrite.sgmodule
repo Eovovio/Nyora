@@ -8,6 +8,7 @@
 ^https?://(?:www\.)?(?:g|google)\.cn(.*)$ https://www.google.com$1 302
 # 𝐆𝐢𝐭𝐇𝐮𝐛
 ^https?://sol/(.*)$ https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icon/$1.png 302
+^https?://alice/(.*)$ https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/$1.png 302
 ^https?://astra/(.*)$ https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Rules/$1.list 302
 ^https?://ip/(.*)$ https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Rules/ip/$1.list 302
 ^https?://noip/(.*)$ https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Rules/non_ip/$1.list 302
