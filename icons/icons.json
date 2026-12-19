@@ -1,0 +1,33 @@
+{
+    "name": "GitHub@Vaerios",
+    "icons": [
+         { "name": "AI", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/AI.png"},
+         { "name": "Apple", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Apple.png"},
+         { "name": "Bilibili", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Bilibili.png"},
+         { "name": "Canada", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/CA.png"},
+         { "name": "China", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/CN.png"},
+         { "name": "Claude", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Claude.png"},
+         { "name": "Disney", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Disney.png"},
+         { "name": "Emby", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Emby.png"},
+         { "name": "EmbyPro", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/EmbyPro.png"},
+         { "name": "Facebook", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Facebook.png"},
+         { "name": "Gemini", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Gemini.png"},
+         { "name": "Germany", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/DE.png"},
+         { "name": "HongKong", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/HK.png"},
+         { "name": "Hulu", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Hulu.png"},
+         { "name": "Instagram", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Instagram.png"},
+         { "name": "Japan", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/JP.png"},
+         { "name": "Korea", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/KO.png"},
+         { "name": "Microsoft", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Microsoft.png"},
+         { "name": "Mystic", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Mystic.png"},
+         { "name": "Netflix", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Netflix.png"},
+         { "name": "Proxy", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Proxy.png"},
+         { "name": "Singapore", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/SG.png"},
+         { "name": "Telegram", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Telegram.png"},
+         { "name": "Tiktok", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Tiktok.png"},
+         { "name": "Twitter", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/Twitter.png"},
+         { "name": "United Kingdom", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/GB.png"},
+         { "name": "USA", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/USA.png"},
+         { "name": "YouTube", "url": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/icons/YouTube.png"}
+    ]
+}
