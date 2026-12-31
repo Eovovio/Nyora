@@ -1,3 +1,4 @@
+DOMAIN,api.deepseek.com
 DOMAIN,app.jianguoyun.com
 DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
@@ -91,8 +92,11 @@ DOMAIN-SUFFIX,heytapdownload.com
 DOMAIN-SUFFIX,hihonorcdn.com
 DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hls.huya.com
+DOMAIN-SUFFIX,huazhu.com
+DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,iosapps.itunes.apple.com
 DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,kwaicdn.com
@@ -116,6 +120,7 @@ DOMAIN-SUFFIX,qhres.com
 DOMAIN-SUFFIX,qhres2.com
 DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN-SUFFIX,res.netease.com
+DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,sinaimg.com
